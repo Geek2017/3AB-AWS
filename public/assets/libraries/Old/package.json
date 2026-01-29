@@ -28,6 +28,6 @@
   ],
   "devDependencies": {
     "gulp": "github:gulpjs/gulp",
-    "gulp-sass": "^4.0.2"
+    "gulp-sass": "^6.0.1"
   }
 }
